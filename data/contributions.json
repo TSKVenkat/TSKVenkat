@@ -1,58 +1,23 @@
 {
   "user": "TSKVenkat",
-  "generated": "2026-12-19",
+  "generated": "2026-12-20",
   "range": {
-    "start": "2025-12-14",
-    "end": "2026-12-19"
+    "start": "2025-12-21",
+    "end": "2026-12-20"
   },
   "stats": {
-    "total": 2346,
-    "active_days": 286,
+    "total": 2322,
+    "active_days": 281,
     "max_day": {
       "date": "2026-06-03",
       "count": 163
     },
-    "current_streak": 17,
+    "current_streak": 18,
     "longest_streak": 134,
-    "avg_per_active_day": 8.2,
+    "avg_per_active_day": 8.26,
     "last_30": 90
   },
   "days": [
-    {
-      "date": "2025-12-14",
-      "count": 18,
-      "level": 1
-    },
-    {
-      "date": "2025-12-15",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-16",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-17",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-12-18",
-      "count": 2,
-      "level": 1
-    },
-    {
-      "date": "2025-12-19",
-      "count": 1,
-      "level": 1
-    },
-    {
-      "date": "2025-12-20",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-21",
       "count": 0,
@@ -1870,6 +1835,11 @@
     },
     {
       "date": "2026-12-19",
+      "count": 1,
+      "level": 1
+    },
+    {
+      "date": "2026-12-20",
       "count": 0,
       "level": 0
     }
